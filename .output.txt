@@ -1,0 +1,625 @@
+RentalHomes     RentalHomes.sln
+./RentalHomes:
+Areas                           Views
+Controllers                     appsettings.Development.json
+Data                            appsettings.json
+Models                          bin
+Program.cs                      bin\Debug
+Properties                      obj
+RentalHomes.csproj              wwwroot
+RentalHomes.db
+./RentalHomes/Areas:
+Identity
+./RentalHomes/Areas/Identity:
+Pages
+./RentalHomes/Areas/Identity/Pages:
+_ViewStart.cshtml
+./RentalHomes/Controllers:
+HomeController.cs       HomesController.cs
+./RentalHomes/Data:
+ApplicationDbContext.cs Migrations
+./RentalHomes/Data/Migrations:
+20260210211637_InitialCreate.Designer.cs
+20260210211637_InitialCreate.cs
+ApplicationDbContextModelSnapshot.cs
+./RentalHomes/Models:
+ErrorViewModel.cs       Home.cs                 Inquiry.cs
+./RentalHomes/Properties:
+launchSettings.json
+./RentalHomes/Views:
+Home                    Shared                  _ViewStart.cshtml
+Homes                   _ViewImports.cshtml
+./RentalHomes/Views/Home:
+Index.cshtml    Privacy.cshtml
+./RentalHomes/Views/Homes:
+Create.cshtml   Details.cshtml  Index.cshtml
+Delete.cshtml   Edit.cshtml     Panel.cshtml
+./RentalHomes/Views/Shared:
+Error.cshtml                            _LoginPartial.cshtml
+_Layout.cshtml                          _ValidationScriptsPartial.cshtml
+_Layout.cshtml.css
+./RentalHomes/bin:
+Debug
+./RentalHomes/bin/Debug:
+net10.0
+./RentalHomes/bin/Debug/net10.0:
+Humanizer.dll
+Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore.dll
+Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+Microsoft.AspNetCore.Identity.UI.dll
+Microsoft.Build.Framework.dll
+Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+Microsoft.CodeAnalysis.CSharp.dll
+Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+Microsoft.CodeAnalysis.Workspaces.dll
+Microsoft.CodeAnalysis.dll
+Microsoft.Data.Sqlite.dll
+Microsoft.EntityFrameworkCore.Abstractions.dll
+Microsoft.EntityFrameworkCore.Design.dll
+Microsoft.EntityFrameworkCore.Relational.dll
+Microsoft.EntityFrameworkCore.Sqlite.dll
+Microsoft.EntityFrameworkCore.dll
+Microsoft.Extensions.DependencyModel.dll
+Microsoft.VisualStudio.SolutionPersistence.dll
+Mono.TextTemplating.dll
+Newtonsoft.Json.dll
+RentalHomes
+RentalHomes.deps.json
+RentalHomes.dll
+RentalHomes.pdb
+RentalHomes.runtimeconfig.json
+RentalHomes.staticwebassets.endpoints.json
+RentalHomes.staticwebassets.runtime.json
+SQLitePCLRaw.batteries_v2.dll
+SQLitePCLRaw.core.dll
+SQLitePCLRaw.provider.e_sqlite3.dll
+System.CodeDom.dll
+System.Composition.AttributedModel.dll
+System.Composition.Convention.dll
+System.Composition.Hosting.dll
+System.Composition.Runtime.dll
+System.Composition.TypedParts.dll
+appsettings.Development.json
+appsettings.json
+bin
+cs
+de
+es
+fr
+it
+ja
+ko
+pl
+pt-BR
+ru
+runtimes
+tr
+zh-Hans
+zh-Hant
+./RentalHomes/bin/Debug/net10.0/bin:
+Debug
+./RentalHomes/bin/Debug/net10.0/bin/Debug:
+net10.0
+./RentalHomes/bin/Debug/net10.0/bin/Debug/net10.0:
+RentalHomes.deps.json
+RentalHomes.runtimeconfig.json
+RentalHomes.staticwebassets.endpoints.json
+RentalHomes.staticwebassets.runtime.json
+appsettings.Development.json
+appsettings.json
+bin
+./RentalHomes/bin/Debug/net10.0/bin/Debug/net10.0/bin:
+Debug
+./RentalHomes/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug:
+net10.0
+./RentalHomes/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0:
+RentalHomes.deps.json
+RentalHomes.runtimeconfig.json
+RentalHomes.staticwebassets.endpoints.json
+RentalHomes.staticwebassets.runtime.json
+appsettings.Development.json
+appsettings.json
+bin
+./RentalHomes/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin:
+Debug
+./RentalHomes/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug:
+net10.0
+./RentalHomes/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0:
+RentalHomes.deps.json
+RentalHomes.runtimeconfig.json
+RentalHomes.staticwebassets.endpoints.json
+RentalHomes.staticwebassets.runtime.json
+appsettings.Development.json
+appsettings.json
+bin
+./RentalHomes/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin:
+Debug
+./RentalHomes/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug:
+net10.0
+./RentalHomes/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0:
+RentalHomes.deps.json
+RentalHomes.runtimeconfig.json
+RentalHomes.staticwebassets.endpoints.json
+RentalHomes.staticwebassets.runtime.json
+appsettings.Development.json
+appsettings.json
+bin
+./RentalHomes/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin:
+Debug
+./RentalHomes/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug:
+net10.0
+./RentalHomes/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0:
+RentalHomes.deps.json
+RentalHomes.runtimeconfig.json
+RentalHomes.staticwebassets.endpoints.json
+RentalHomes.staticwebassets.runtime.json
+appsettings.Development.json
+appsettings.json
+bin
+./RentalHomes/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin:
+Debug
+./RentalHomes/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug:
+net10.0
+./RentalHomes/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0/bin/Debug/net10.0:
+RentalHomes.deps.json
+RentalHomes.runtimeconfig.json
+RentalHomes.staticwebassets.endpoints.json
+RentalHomes.staticwebassets.runtime.json
+appsettings.Development.json
+appsettings.json
+./RentalHomes/bin/Debug/net10.0/cs:
+Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Microsoft.CodeAnalysis.CSharp.resources.dll
+Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+Microsoft.CodeAnalysis.Workspaces.resources.dll
+Microsoft.CodeAnalysis.resources.dll
+./RentalHomes/bin/Debug/net10.0/de:
+Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Microsoft.CodeAnalysis.CSharp.resources.dll
+Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+Microsoft.CodeAnalysis.Workspaces.resources.dll
+Microsoft.CodeAnalysis.resources.dll
+./RentalHomes/bin/Debug/net10.0/es:
+Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Microsoft.CodeAnalysis.CSharp.resources.dll
+Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+Microsoft.CodeAnalysis.Workspaces.resources.dll
+Microsoft.CodeAnalysis.resources.dll
+./RentalHomes/bin/Debug/net10.0/fr:
+Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Microsoft.CodeAnalysis.CSharp.resources.dll
+Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+Microsoft.CodeAnalysis.Workspaces.resources.dll
+Microsoft.CodeAnalysis.resources.dll
+./RentalHomes/bin/Debug/net10.0/it:
+Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Microsoft.CodeAnalysis.CSharp.resources.dll
+Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+Microsoft.CodeAnalysis.Workspaces.resources.dll
+Microsoft.CodeAnalysis.resources.dll
+./RentalHomes/bin/Debug/net10.0/ja:
+Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Microsoft.CodeAnalysis.CSharp.resources.dll
+Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+Microsoft.CodeAnalysis.Workspaces.resources.dll
+Microsoft.CodeAnalysis.resources.dll
+./RentalHomes/bin/Debug/net10.0/ko:
+Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Microsoft.CodeAnalysis.CSharp.resources.dll
+Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+Microsoft.CodeAnalysis.Workspaces.resources.dll
+Microsoft.CodeAnalysis.resources.dll
+./RentalHomes/bin/Debug/net10.0/pl:
+Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Microsoft.CodeAnalysis.CSharp.resources.dll
+Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+Microsoft.CodeAnalysis.Workspaces.resources.dll
+Microsoft.CodeAnalysis.resources.dll
+./RentalHomes/bin/Debug/net10.0/pt-BR:
+Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Microsoft.CodeAnalysis.CSharp.resources.dll
+Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+Microsoft.CodeAnalysis.Workspaces.resources.dll
+Microsoft.CodeAnalysis.resources.dll
+./RentalHomes/bin/Debug/net10.0/ru:
+Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Microsoft.CodeAnalysis.CSharp.resources.dll
+Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+Microsoft.CodeAnalysis.Workspaces.resources.dll
+Microsoft.CodeAnalysis.resources.dll
+./RentalHomes/bin/Debug/net10.0/runtimes:
+browser-wasm            linux-musl-s390x        maccatalyst-x64
+linux-arm               linux-musl-x64          osx-arm64
+linux-arm64             linux-ppc64le           osx-x64
+linux-armel             linux-riscv64           win-arm
+linux-mips64            linux-s390x             win-arm64
+linux-musl-arm          linux-x64               win-x64
+linux-musl-arm64        linux-x86               win-x86
+linux-musl-riscv64      maccatalyst-arm64
+./RentalHomes/bin/Debug/net10.0/runtimes/browser-wasm:
+nativeassets
+./RentalHomes/bin/Debug/net10.0/runtimes/browser-wasm/nativeassets:
+net9.0
+./RentalHomes/bin/Debug/net10.0/runtimes/browser-wasm/nativeassets/net9.0:
+e_sqlite3.a
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-arm:
+native
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-arm/native:
+libe_sqlite3.so
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-arm64:
+native
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-arm64/native:
+libe_sqlite3.so
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-armel:
+native
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-armel/native:
+libe_sqlite3.so
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-mips64:
+native
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-mips64/native:
+libe_sqlite3.so
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-musl-arm:
+native
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-musl-arm/native:
+libe_sqlite3.so
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-musl-arm64:
+native
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-musl-arm64/native:
+libe_sqlite3.so
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-musl-riscv64:
+native
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-musl-riscv64/native:
+libe_sqlite3.so
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-musl-s390x:
+native
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-musl-s390x/native:
+libe_sqlite3.so
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-musl-x64:
+native
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-musl-x64/native:
+libe_sqlite3.so
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-ppc64le:
+native
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-ppc64le/native:
+libe_sqlite3.so
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-riscv64:
+native
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-riscv64/native:
+libe_sqlite3.so
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-s390x:
+native
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-s390x/native:
+libe_sqlite3.so
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-x64:
+native
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-x64/native:
+libe_sqlite3.so
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-x86:
+native
+./RentalHomes/bin/Debug/net10.0/runtimes/linux-x86/native:
+libe_sqlite3.so
+./RentalHomes/bin/Debug/net10.0/runtimes/maccatalyst-arm64:
+native
+./RentalHomes/bin/Debug/net10.0/runtimes/maccatalyst-arm64/native:
+libe_sqlite3.dylib
+./RentalHomes/bin/Debug/net10.0/runtimes/maccatalyst-x64:
+native
+./RentalHomes/bin/Debug/net10.0/runtimes/maccatalyst-x64/native:
+libe_sqlite3.dylib
+./RentalHomes/bin/Debug/net10.0/runtimes/osx-arm64:
+native
+./RentalHomes/bin/Debug/net10.0/runtimes/osx-arm64/native:
+libe_sqlite3.dylib
+./RentalHomes/bin/Debug/net10.0/runtimes/osx-x64:
+native
+./RentalHomes/bin/Debug/net10.0/runtimes/osx-x64/native:
+libe_sqlite3.dylib
+./RentalHomes/bin/Debug/net10.0/runtimes/win-arm:
+native
+./RentalHomes/bin/Debug/net10.0/runtimes/win-arm/native:
+e_sqlite3.dll
+./RentalHomes/bin/Debug/net10.0/runtimes/win-arm64:
+native
+./RentalHomes/bin/Debug/net10.0/runtimes/win-arm64/native:
+e_sqlite3.dll
+./RentalHomes/bin/Debug/net10.0/runtimes/win-x64:
+native
+./RentalHomes/bin/Debug/net10.0/runtimes/win-x64/native:
+e_sqlite3.dll
+./RentalHomes/bin/Debug/net10.0/runtimes/win-x86:
+native
+./RentalHomes/bin/Debug/net10.0/runtimes/win-x86/native:
+e_sqlite3.dll
+./RentalHomes/bin/Debug/net10.0/tr:
+Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Microsoft.CodeAnalysis.CSharp.resources.dll
+Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+Microsoft.CodeAnalysis.Workspaces.resources.dll
+Microsoft.CodeAnalysis.resources.dll
+./RentalHomes/bin/Debug/net10.0/zh-Hans:
+Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Microsoft.CodeAnalysis.CSharp.resources.dll
+Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+Microsoft.CodeAnalysis.Workspaces.resources.dll
+Microsoft.CodeAnalysis.resources.dll
+./RentalHomes/bin/Debug/net10.0/zh-Hant:
+Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+Microsoft.CodeAnalysis.CSharp.resources.dll
+Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+Microsoft.CodeAnalysis.Workspaces.resources.dll
+Microsoft.CodeAnalysis.resources.dll
+./RentalHomes/bin\Debug:
+net10.0
+./RentalHomes/bin\Debug/net10.0:
+BuildHost-net472        BuildHost-netcore
+./RentalHomes/bin\Debug/net10.0/BuildHost-net472:
+Microsoft.Build.Locator.dll
+Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe
+Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.exe.config
+Microsoft.IO.Redist.dll
+Newtonsoft.Json.dll
+System.Buffers.dll
+System.Collections.Immutable.dll
+System.CommandLine.dll
+System.Memory.dll
+System.Numerics.Vectors.dll
+System.Runtime.CompilerServices.Unsafe.dll
+System.Threading.Tasks.Extensions.dll
+cs
+de
+es
+fr
+it
+ja
+ko
+pl
+pt-BR
+ru
+tr
+zh-Hans
+zh-Hant
+./RentalHomes/bin\Debug/net10.0/BuildHost-net472/cs:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-net472/de:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-net472/es:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-net472/fr:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-net472/it:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-net472/ja:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-net472/ko:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-net472/pl:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-net472/pt-BR:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-net472/ru:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-net472/tr:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-net472/zh-Hans:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-net472/zh-Hant:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-netcore:
+Microsoft.Build.Locator.dll
+Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.deps.json
+Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.runtimeconfig.json
+Newtonsoft.Json.dll
+System.Collections.Immutable.dll
+System.CommandLine.dll
+cs
+de
+es
+fr
+it
+ja
+ko
+pl
+pt-BR
+ru
+tr
+zh-Hans
+zh-Hant
+./RentalHomes/bin\Debug/net10.0/BuildHost-netcore/cs:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-netcore/de:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-netcore/es:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-netcore/fr:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-netcore/it:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-netcore/ja:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-netcore/ko:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-netcore/pl:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-netcore/pt-BR:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-netcore/ru:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-netcore/tr:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-netcore/zh-Hans:
+System.CommandLine.resources.dll
+./RentalHomes/bin\Debug/net10.0/BuildHost-netcore/zh-Hant:
+System.CommandLine.resources.dll
+./RentalHomes/obj:
+Debug                                   project.nuget.cache
+RentalHomes.csproj.nuget.dgspec.json    project.packagespec.json
+RentalHomes.csproj.nuget.g.props        rider.project.model.nuget.info
+RentalHomes.csproj.nuget.g.targets      rider.project.restore.info
+project.assets.json
+./RentalHomes/obj/Debug:
+net10.0
+./RentalHomes/obj/Debug/net10.0:
+RentalHo.653D9895.Up2Date
+RentalHomes.AssemblyInfo.cs
+RentalHomes.AssemblyInfoInputs.cache
+RentalHomes.GeneratedMSBuildEditorConfig.editorconfig
+RentalHomes.GlobalUsings.g.cs
+RentalHomes.MvcApplicationPartsAssemblyInfo.cache
+RentalHomes.MvcApplicationPartsAssemblyInfo.cs
+RentalHomes.RazorAssemblyInfo.cache
+RentalHomes.RazorAssemblyInfo.cs
+RentalHomes.assets.cache
+RentalHomes.csproj.AssemblyReference.cache
+RentalHomes.csproj.CoreCompileInputs.cache
+RentalHomes.csproj.FileListAbsolute.txt
+RentalHomes.dll
+RentalHomes.genruntimeconfig.cache
+RentalHomes.pdb
+apphost
+compressed
+rbcswa.dswa.cache.json
+ref
+refint
+rjimswa.dswa.cache.json
+rjsmcshtml.dswa.cache.json
+rjsmrazor.dswa.cache.json
+rpswa.dswa.cache.json
+scopedcss
+staticwebassets
+staticwebassets.build.endpoints.json
+staticwebassets.build.json
+staticwebassets.build.json.cache
+staticwebassets.development.json
+swae.build.ex.cache
+./RentalHomes/obj/Debug/net10.0/compressed:
+0k1i85ntyh-{0}-6cfz1n2cew-6cfz1n2cew.gz k8b25g0zwc-{0}-b7pk76d08c-b7pk76d08c.gz
+14ipv7q33s-{0}-bqjiyaj88i-bqjiyaj88i.gz k94fghaz4i-{0}-0i3buxo5is-0i3buxo5is.gz
+1fc4q00scq-{0}-khv3u5hwcm-khv3u5hwcm.gz k9wh4ieka6-{0}-jd9uben2k1-jd9uben2k1.gz
+1sa1y0tob5-{0}-b7pk76d08c-b7pk76d08c.gz kmnwj2114z-{0}-h1s4sie4z3-h1s4sie4z3.gz
+1zoa6pd8vh-{0}-7wf8l0zg6r-7wf8l0zg6r.gz kwxn57tjed-{0}-notf2xhcfb-notf2xhcfb.gz
+26twznlqg3-{0}-lugek5hnai-lugek5hnai.gz l186vlgaag-{0}-37tfw0ft22-37tfw0ft22.gz
+2dcx7zvtgs-{0}-493y06b0oq-493y06b0oq.gz l7ocmwgl94-{0}-y7v9cxd14o-y7v9cxd14o.gz
+2jtssnf46g-{0}-kbrnm935zg-kbrnm935zg.gz ldxy2n3w6q-{0}-356vix0kms-356vix0kms.gz
+2tikzqlmtu-{0}-ag7o75518u-ag7o75518u.gz lr5hmrr0j7-{0}-493y06b0oq-493y06b0oq.gz
+3fstz34oe5-{0}-j5mq2jizvt-j5mq2jizvt.gz mrn5hmfwgj-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+3tzsqhslk9-{0}-ub07r2b239-ub07r2b239.gz mznc6gfvgu-{0}-47otxtyo56-47otxtyo56.gz
+47012z8l2l-{0}-pj5nd1wqec-pj5nd1wqec.gz n1hesvnvr4-{0}-ausgxo2sd3-ausgxo2sd3.gz
+4vzefxwp2m-{0}-46ein0sx1k-46ein0sx1k.gz n7ijhwtstz-{0}-37tfw0ft22-37tfw0ft22.gz
+58szqk24jt-{0}-63fj8s7r0e-63fj8s7r0e.gz ndhtnzlgxm-{0}-6pdc2jztkx-6pdc2jztkx.gz
+5mbxf0diab-{0}-hrwsygsryq-hrwsygsryq.gz nezrqnk58p-{0}-muycvpuwrr-muycvpuwrr.gz
+6djf5x0tf9-{0}-jj8uyg4cgr-jj8uyg4cgr.gz nlrl0f3xs3-{0}-jd9uben2k1-jd9uben2k1.gz
+6fjzq0fepw-{0}-fsbi9cje9m-fsbi9cje9m.gz ns4583i71s-{0}-s35ty4nyc5-s35ty4nyc5.gz
+6ytb1i5jws-{0}-jfsiqqwiad-jfsiqqwiad.gz nva7qxy90h-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+777ijluks2-{0}-muycvpuwrr-muycvpuwrr.gz o0uf3a4yq3-{0}-0j3bgjxly4-0j3bgjxly4.gz
+7o8oyvng68-{0}-tdbxkamptv-tdbxkamptv.gz o5k23vqhrk-{0}-06098lyss8-06098lyss8.gz
+7tixal4dgm-{0}-pk9g2wxc8p-pk9g2wxc8p.gz ofa40bqe71-{0}-b9sayid5wm-b9sayid5wm.gz
+8axix7wldr-{0}-fsbi9cje9m-fsbi9cje9m.gz ogn8s4v920-{0}-7wf8l0zg6r-7wf8l0zg6r.gz
+8by2vn1la1-{0}-ilo7uva0vt-ilo7uva0vt.gz oxk5o6czdw-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+8xykfy6qmd-{0}-r4e9w2rdcm-r4e9w2rdcm.gz p0gfc9hwg2-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+8yp2kal60d-{0}-o1o13a6vjx-o1o13a6vjx.gz pogzkicjpz-{0}-0j3bgjxly4-0j3bgjxly4.gz
+9glsckmvxo-{0}-aexeepp0ev-aexeepp0ev.gz q3naettu8c-{0}-4v8eqarkd7-4v8eqarkd7.gz
+9muusbdg0a-{0}-x0q3zqp4vz-x0q3zqp4vz.gz qfr28sqcy1-{0}-ft3s53vfgj-ft3s53vfgj.gz
+9o00op55yw-{0}-fvhpjtyr6v-fvhpjtyr6v.gz rh65p086id-{0}-c2jlpeoesf-c2jlpeoesf.gz
+a3ygkwa5zy-{0}-2z0ns9nrw6-2z0ns9nrw6.gz rsc7qacj1u-{0}-hrwsygsryq-hrwsygsryq.gz
+ah2p6t82tt-{0}-c2oey78nd0-c2oey78nd0.gz rym99rg0p1-{0}-87fc7y1x7t-87fc7y1x7t.gz
+ahxqecmbrv-{0}-xzw0cte36n-xzw0cte36n.gz rzxad1q49a-{0}-nvvlpmu67g-nvvlpmu67g.gz
+akx09j7489-{0}-pj5nd1wqec-pj5nd1wqec.gz s3tglgz8hr-{0}-kbrnm935zg-kbrnm935zg.gz
+b9lhb08218-{0}-ttgo8qnofa-ttgo8qnofa.gz sf8kf2lula-{0}-cosvhxvwiu-cosvhxvwiu.gz
+bh4v3mdph9-{0}-v0zj4ognzu-v0zj4ognzu.gz t0qo7o574p-{0}-o1o13a6vjx-o1o13a6vjx.gz
+buenhl1mdh-{0}-ft3s53vfgj-ft3s53vfgj.gz t6e3b82hrf-{0}-mrlpezrjn3-mrlpezrjn3.gz
+bww8ud00yd-{0}-ausgxo2sd3-ausgxo2sd3.gz tcsushprpz-{0}-ttgo8qnofa-ttgo8qnofa.gz
+csv2gy2p9u-{0}-2z0ns9nrw6-2z0ns9nrw6.gz tg53r17ghy-{0}-dxx9fxp4il-dxx9fxp4il.gz
+cynp17w084-{0}-c2oey78nd0-c2oey78nd0.gz toxxbli7l7-{0}-aexeepp0ev-aexeepp0ev.gz
+d5z9sfpxbi-{0}-rzd6atqjts-rzd6atqjts.gz tpsq5dibur-{0}-0i3buxo5is-0i3buxo5is.gz
+dwp2943vvz-{0}-6cfz1n2cew-6cfz1n2cew.gz tqat95b3ih-{0}-ag7o75518u-ag7o75518u.gz
+e5en1ibpjj-{0}-46ein0sx1k-46ein0sx1k.gz u8428c4e9i-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+e8yny9lbk7-{0}-s35ty4nyc5-s35ty4nyc5.gz ug7ej7sh9k-{0}-v0zj4ognzu-v0zj4ognzu.gz
+eay3m1h462-{0}-rzd6atqjts-rzd6atqjts.gz uivvw9o8r0-{0}-erw9l3u2r3-erw9l3u2r3.gz
+eb27mqwgz2-{0}-erw9l3u2r3-erw9l3u2r3.gz uocis9wxbx-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+edcrak57d7-{0}-k8d9w2qqmf-k8d9w2qqmf.gz v0zgfp0y55-{0}-87fc7y1x7t-87fc7y1x7t.gz
+enty4euog3-{0}-dxx9fxp4il-dxx9fxp4il.gz v5tvia32ah-{0}-vr1egmr9el-vr1egmr9el.gz
+ev1wwd1lur-{0}-qlccset4i1-qlccset4i1.gz vltxs1u3vm-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+fcthycj2aj-{0}-ub07r2b239-ub07r2b239.gz vsrbd71spn-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+g5a9xg68e0-{0}-ee0r1s7dh0-ee0r1s7dh0.gz vw9sls9bhj-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+h9vwtoirpy-{0}-j5mq2jizvt-j5mq2jizvt.gz w0ingoeuy2-{0}-c2jlpeoesf-c2jlpeoesf.gz
+hb2exrhqke-{0}-fr7q2aak1r-fr7q2aak1r.gz w1sqtuuve8-{0}-bqjiyaj88i-bqjiyaj88i.gz
+hh8ihyobdx-{0}-d7shbmvgxk-d7shbmvgxk.gz wxoem26lyr-{0}-l3n5xuwxn8-l3n5xuwxn8.gz
+higufxz8op-{0}-vr1egmr9el-vr1egmr9el.gz xa379ftczi-{0}-6pdc2jztkx-6pdc2jztkx.gz
+hmupjfirj8-{0}-iovd86k7lj-iovd86k7lj.gz xak3a7gu2d-{0}-khv3u5hwcm-khv3u5hwcm.gz
+igscs4x0yk-{0}-h1s4sie4z3-h1s4sie4z3.gz y56rhans17-{0}-d7shbmvgxk-d7shbmvgxk.gz
+ijlv5r36e4-{0}-cosvhxvwiu-cosvhxvwiu.gz y5znzx8n4x-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+ip18l09rfg-{0}-tdbxkamptv-tdbxkamptv.gz yfc7ypekbg-{0}-mlv21k5csn-mlv21k5csn.gz
+itzirru528-{0}-4v8eqarkd7-4v8eqarkd7.gz ym8tkpcl2i-{0}-y7v9cxd14o-y7v9cxd14o.gz
+ivy2s9gwh5-{0}-iovd86k7lj-iovd86k7lj.gz ypthv7q62w-{0}-83jwlth58m-83jwlth58m.gz
+iwzhxmg0l1-{0}-06098lyss8-06098lyss8.gz z3qvav8aa0-{0}-61n19gt1b8-61n19gt1b8.gz
+iznc766avz-{0}-nvvlpmu67g-nvvlpmu67g.gz z408qb6q7a-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+j3hwsq15kh-{0}-47otxtyo56-47otxtyo56.gz zap00c0tb5-{0}-63fj8s7r0e-63fj8s7r0e.gz
+j9swiz3yzq-{0}-90yqlj465b-90yqlj465b.gz zzna4nrm5w-{0}-notf2xhcfb-notf2xhcfb.gz
+./RentalHomes/obj/Debug/net10.0/ref:
+RentalHomes.dll
+./RentalHomes/obj/Debug/net10.0/refint:
+RentalHomes.dll
+./RentalHomes/obj/Debug/net10.0/scopedcss:
+Views           bundle          projectbundle
+./RentalHomes/obj/Debug/net10.0/scopedcss/Views:
+Shared
+./RentalHomes/obj/Debug/net10.0/scopedcss/Views/Shared:
+_Layout.cshtml.rz.scp.css
+./RentalHomes/obj/Debug/net10.0/scopedcss/bundle:
+RentalHomes.styles.css
+./RentalHomes/obj/Debug/net10.0/scopedcss/projectbundle:
+RentalHomes.bundle.scp.css
+./RentalHomes/obj/Debug/net10.0/staticwebassets:
+./RentalHomes/wwwroot:
+css             favicon.ico     js              lib
+./RentalHomes/wwwroot/css:
+site.css
+./RentalHomes/wwwroot/js:
+site.js
+./RentalHomes/wwwroot/lib:
+bootstrap                       jquery-validation
+jquery                          jquery-validation-unobtrusive
+./RentalHomes/wwwroot/lib/bootstrap:
+LICENSE dist
+./RentalHomes/wwwroot/lib/bootstrap/dist:
+css     js
+./RentalHomes/wwwroot/lib/bootstrap/dist/css:
+bootstrap-grid.css                      bootstrap-utilities.css
+bootstrap-grid.css.map                  bootstrap-utilities.css.map
+bootstrap-grid.min.css                  bootstrap-utilities.min.css
+bootstrap-grid.min.css.map              bootstrap-utilities.min.css.map
+bootstrap-grid.rtl.css                  bootstrap-utilities.rtl.css
+bootstrap-grid.rtl.css.map              bootstrap-utilities.rtl.css.map
+bootstrap-grid.rtl.min.css              bootstrap-utilities.rtl.min.css
+bootstrap-grid.rtl.min.css.map          bootstrap-utilities.rtl.min.css.map
+bootstrap-reboot.css                    bootstrap.css
+bootstrap-reboot.css.map                bootstrap.css.map
+bootstrap-reboot.min.css                bootstrap.min.css
+bootstrap-reboot.min.css.map            bootstrap.min.css.map
+bootstrap-reboot.rtl.css                bootstrap.rtl.css
+bootstrap-reboot.rtl.css.map            bootstrap.rtl.css.map
+bootstrap-reboot.rtl.min.css            bootstrap.rtl.min.css
+bootstrap-reboot.rtl.min.css.map        bootstrap.rtl.min.css.map
+./RentalHomes/wwwroot/lib/bootstrap/dist/js:
+bootstrap.bundle.js             bootstrap.esm.min.js
+bootstrap.bundle.js.map         bootstrap.esm.min.js.map
+bootstrap.bundle.min.js         bootstrap.js
+bootstrap.bundle.min.js.map     bootstrap.js.map
+bootstrap.esm.js                bootstrap.min.js
+bootstrap.esm.js.map            bootstrap.min.js.map
+./RentalHomes/wwwroot/lib/jquery:
+LICENSE.txt     dist
+./RentalHomes/wwwroot/lib/jquery/dist:
+jquery.js               jquery.min.map          jquery.slim.min.js
+jquery.min.js           jquery.slim.js          jquery.slim.min.map
+./RentalHomes/wwwroot/lib/jquery-validation:
+LICENSE.md      dist
+./RentalHomes/wwwroot/lib/jquery-validation/dist:
+additional-methods.js           jquery.validate.js
+additional-methods.min.js       jquery.validate.min.js
+./RentalHomes/wwwroot/lib/jquery-validation-unobtrusive:
+LICENSE.txt     dist
+./RentalHomes/wwwroot/lib/jquery-validation-unobtrusive/dist:
+jquery.validate.unobtrusive.js          jquery.validate.unobtrusive.min.js

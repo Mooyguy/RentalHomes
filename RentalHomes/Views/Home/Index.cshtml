@@ -1,0 +1,43 @@
+﻿@{
+    ViewData["Title"] = "Welcome to RentalHomes";
+}
+
+<div class="container py-5">
+    <div class="row align-items-center py-5">
+        <div class="col-lg-6">
+            <h1 class="display-3 fw-bold mb-4">Find Your Next Dream Home</h1>
+            <p class="lead mb-5 text-muted">Browse through our extensive list of available rental homes or list your own property today. The easiest way to rent and manage your properties.</p>
+            <div class="d-grid gap-3 d-sm-flex">
+                <a asp-controller="Homes" asp-action="Index" class="btn btn-primary btn-lg px-5 rounded-pill shadow">Browse Homes</a>
+                <a asp-controller="Homes" asp-action="Panel" class="btn btn-outline-secondary btn-lg px-5 rounded-pill">List Your Home</a>
+            </div>
+        </div>
+        <div class="col-lg-6 mt-5 mt-lg-0">
+            <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&q=80&w=1000" class="img-fluid rounded-4 shadow-lg" alt="Beautiful Home">
+        </div>
+    </div>
+
+    <div class="row g-4 py-5 text-center mt-5">
+        <div class="col-md-4">
+            <div class="p-4 bg-white rounded-4 shadow-sm border h-100">
+                <i class="bi bi-search text-primary" style="font-size: 3rem;"></i>
+                <h3 class="h4 mt-3">Easy Search</h3>
+                <p class="text-muted">Quickly find the perfect home that fits your budget and lifestyle.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="p-4 bg-white rounded-4 shadow-sm border h-100">
+                <i class="bi bi-chat-heart text-danger" style="font-size: 3rem;"></i>
+                <h3 class="h4 mt-3">Direct Inquiry</h3>
+                <p class="text-muted">Connect directly with property owners and send inquiries in seconds.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="p-4 bg-white rounded-4 shadow-sm border h-100">
+                <i class="bi bi-person-check text-success" style="font-size: 3rem;"></i>
+                <h3 class="h4 mt-3">Verified Owners</h3>
+                <p class="text-muted">Register and manage your listings with our secure identity system.</p>
+            </div>
+        </div>
+    </div>
+</div>

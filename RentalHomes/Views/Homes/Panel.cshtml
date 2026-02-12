@@ -1,0 +1,99 @@
+@model IEnumerable<RentalHomes.Models.Home>
+
+@{
+    ViewData["Title"] = "My Panel";
+    var inquiries = ViewBag.Inquiries as IEnumerable<RentalHomes.Models.Inquiry>;
+}
+
+<div class="container mt-4">
+    <h1 class="display-4 mb-4">Management Panel</h1>
+
+    <ul class="nav nav-tabs mb-4" id="panelTab" role="tablist">
+        <li class="nav-item" role="presentation">
+            <button class="nav-link active" id="homes-tab" data-bs-toggle="tab" data-bs-target="#homes" type="button" role="tab">My Homes</button>
+        </li>
+        <li class="nav-item" role="presentation">
+            <button class="nav-link" id="inquiries-tab" data-bs-toggle="tab" data-bs-target="#inquiries" type="button" role="tab">
+                Incoming Inquiries
+                @if (inquiries?.Any() == true) {
+                    <span class="badge bg-danger rounded-pill">@inquiries.Count()</span>
+                }
+            </button>
+        </li>
+    </ul>
+
+    <div class="tab-content" id="panelTabContent">
+        <!-- My Homes Tab -->
+        <div class="tab-pane fade show active" id="homes" role="tabpanel">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h3>My Listed Homes</h3>
+                <a asp-action="Create" class="btn btn-primary rounded-pill"><i class="bi bi-plus"></i> List New Home</a>
+            </div>
+
+            <div class="table-responsive shadow-sm rounded-3">
+                <table class="table table-hover align-middle mb-0">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Title</th>
+                            <th>Address</th>
+                            <th>Price</th>
+                            <th class="text-end">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model) {
+                            <tr>
+                                <td class="fw-bold">@item.Title</td>
+                                <td>@item.Address</td>
+                                <td>@item.Price.ToString("C")</td>
+                                <td class="text-end">
+                                    <div class="btn-group btn-group-sm">
+                                        <a asp-action="Edit" asp-route-id="@item.Id" class="btn btn-outline-primary">Edit</a>
+                                        <a asp-action="Details" asp-route-id="@item.Id" class="btn btn-outline-info">View</a>
+                                        <a asp-action="Delete" asp-route-id="@item.Id" class="btn btn-outline-danger">Delete</a>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                        @if (!Model.Any()) {
+                            <tr>
+                                <td colspan="4" class="text-center py-5 text-muted">You haven't listed any homes yet.</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Inquiries Tab -->
+        <div class="tab-pane fade" id="inquiries" role="tabpanel">
+            <h3>Recent Inquiries</h3>
+            <div class="row row-cols-1 g-3">
+                @if (inquiries?.Any() == true) {
+                    @foreach (var inquiry in inquiries) {
+                        <div class="col">
+                            <div class="card border-start border-primary border-4 shadow-sm h-100">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-start mb-2">
+                                        <h5 class="card-title mb-0">@inquiry.RequesterName</h5>
+                                        <span class="badge bg-light text-dark">@inquiry.CreatedAt.ToString("MMM dd, yyyy HH:mm")</span>
+                                    </div>
+                                    <h6 class="card-subtitle mb-2 text-muted">
+                                        <i class="bi bi-envelope"></i> @inquiry.RequesterEmail | 
+                                        <strong>For:</strong> @inquiry.Home?.Title
+                                    </h6>
+                                    <p class="card-text bg-light p-3 rounded">@inquiry.Message</p>
+                                </div>
+                            </div>
+                        </div>
+                    }
+                } else {
+                    <div class="text-center py-5 text-muted">
+                        <i class="bi bi-chat-dots" style="font-size: 3rem;"></i>
+                        <p>No inquiries yet.</p>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>
